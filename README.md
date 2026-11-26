@@ -1,5 +1,5 @@
 # 💫 About Me:
-<h1 align="center">Hi 👋, I'm Mohammed AbdulAziz</h1><br><h3 align="center">Teacher, somtimes .NET developer,ASP.NET MVC Core, React, Next.js, Python</h3><br><br> 🌱 I’m currently learning **react ,vue,nextjs**<br><br>- 👨‍💻 All of my projects are available at [mohamed.sa](https://mohammadh.sa)
+<h1 align="center">Hi 👋, I'm Mohammed AbdulAziz</h1><br><h3 align="center">Teacher, somtimes .NET developer,ASP.NET MVC Core, React, Next.js, Python</h3><br><br> 🌱 I’m currently learning **react ,vue,nextjs**<br><br>- 👨‍💻 All of my projects are available at [mohamed.sa](https://mohamad.sa)
 <br><br>- 📝 I regularly write articles on (https://mohamed.sa/)<br><br>- 💬 Ask me about **.Net Core**<br><br>- 📫 How to reach me **alhuwaimel.m@gmail.com**<br><br>- 📄 Know about my experiences (https://mohamed.sa/experience)<br>
 
 
